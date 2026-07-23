@@ -1,0 +1,74 @@
+{
+    "users": {
+        "1": {
+            "id": 1,
+            "username": "admin",
+            "password": "$2y$10$1eSyp\/M1OsqphLPDP0elLuJYMOogxS9Gb7NLUyjtG9IIfrZb4bwsy",
+            "nama_lengkap": "Administrator Utama",
+            "created_at": "2026-07-23 05:12:53"
+        },
+        "2": {
+            "id": 2,
+            "username": "user2",
+            "password": "$2y$10$1eSyp\/M1OsqphLPDP0elLuJYMOogxS9Gb7NLUyjtG9IIfrZb4bwsy",
+            "nama_lengkap": "Admin Kasir",
+            "created_at": "2026-07-23 05:12:54"
+        }
+    },
+    "kategori": {
+        "1": {
+            "id": 1,
+            "nama_kategori": "Aksesoris",
+            "created_at": "2026-07-23 05:12:54"
+        },
+        "2": {
+            "id": 2,
+            "nama_kategori": "Oli",
+            "created_at": "2026-07-23 05:12:54"
+        },
+        "3": {
+            "id": 3,
+            "nama_kategori": "Sparepart",
+            "created_at": "2026-07-23 05:12:54"
+        },
+        "4": {
+            "id": 4,
+            "nama_kategori": "Helm",
+            "created_at": "2026-07-23 05:12:54"
+        },
+        "5": {
+            "id": 5,
+            "nama_kategori": "Jaket",
+            "created_at": "2026-07-23 05:12:54"
+        }
+    },
+    "produk": {
+        "1": {
+            "id": 1,
+            "kode_produk": "P0001",
+            "nama_produk": "Helm Full Face Dark Edition",
+            "id_kategori": 4,
+            "deskripsi": "Helm berkualitas tinggi dengan visor anti gores.",
+            "gambar": "helm.png",
+            "created_at": "2026-07-23 05:12:54"
+        },
+        "2": {
+            "id": 2,
+            "kode_produk": "P0002",
+            "nama_produk": "Sarung Tangan Racing Leather",
+            "id_kategori": 1,
+            "deskripsi": "Sarung tangan berbahan kulit asli nyaman dipakai.",
+            "gambar": "sarung_tangan.png",
+            "created_at": "2026-07-23 05:12:54"
+        },
+        "3": {
+            "id": 3,
+            "kode_produk": "P0003",
+            "nama_produk": "Oli Matic Synthetic 1L",
+            "id_kategori": 2,
+            "deskripsi": "Oli pelumas mesin matic performa tinggi.",
+            "gambar": "oli_matic.png",
+            "created_at": "2026-07-23 05:12:54"
+        }
+    }
+}
